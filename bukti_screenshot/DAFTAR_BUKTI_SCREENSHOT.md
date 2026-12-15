@@ -2,15 +2,15 @@
 
 Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_screenshot/`** agar mudah ditempel langsung ke kotak *placeholder* pada **`laporan/Laporan_QA_Fervent_Apparel_Cypress_Jira.docx`**.
 
-- **Sudah Siap Tempel (`SIAP`):** **15 gambar** (+ **5 gambar ekstra** di `bukti_screenshot/ekstra/`).
-- **Perlu Diambil Tim (`MANUAL / TERMINAL / DEVTOOLS`):** **5 gambar** (`3.1`, `3.4`, `3.17`, `3.18`, `L.2`).
+- **Sudah Tertanam Langsung di `.docx` (`SIAP`):** **16 gambar** (+ **5 gambar ekstra** di `bukti_screenshot/ekstra/`).
+- **Sisa *Placeholder* di `.docx`:** **4 gambar** (`3.1`, `3.17`, `3.18`, `L.2`).
 
 | No. Gambar | Status | Nama File di `bukti_screenshot/` atau Cara Mengambil | PIC |
 |---|---|---|---|
 | `Gambar 3.1` | `PERLU DIAMBIL` | Jalankan `npm run test:run:chrome` di terminal lalu *screenshot* baris `[warmup]` + tabel `(Run Finished)` (`4 passing, 8 failing`). | Janatha |
 | `Gambar 3.2` | **`SIAP`** | `Gambar_3.02_HTML_Report_Initial_Run.png` *(diambil otomatis dari `cypress/reports/initial/index.html`)* | Hidayat |
 | `Gambar 3.3` | **`SIAP`** | `Gambar_3.03_HTML_Report_Retest.png` *(diambil otomatis dari `cypress/reports/retest/index.html`)* | Muhammad Akbar |
-| `Gambar 3.4` | `PERLU DIAMBIL` | Buka `cypress-automation/cypress/reports/retest/index.html` di Chrome, gulir ke bagian **F4 — Autentikasi & Proteksi Akses**, lalu *screenshot* tanda centang hijau `TC-AUTH-01` & `TC-AUTH-02`. | Tino |
+| `Gambar 3.4` | **`SIAP`** | `Gambar_3.04_Kelulusan_TC-AUTH-01_dan_02_Retest.png` *(dipotong otomatis dari laporan HTML *Retest*: `TC-AUTH-01` & `02` *pass*, `03` *fail*)* | Tino |
 | `Gambar 3.5` | **`SIAP` (parsial)** | `Gambar_3.05_TC-HOME-04_Drawer_Mobile.png` *(drawer mobile terbuka)*. Opsional: tambahkan potongan dialog `alert('Terima kasih telah berlangganan!')` saat klik `DAFTAR` di footer. | Janatha |
 | `Gambar 3.6` | **`SIAP`** | `Gambar_3.06_TC-COL-04_Collections_Mobile_Typo_Ekslusif.png` *(mobile `390×844` + heading `"Ekslusif"`)* | Hidayat |
 | `Gambar 3.7` | **`SIAP`** | `Gambar_3.07_TC-CART-04_Voucher_SALAH123_Diterima.png` *(voucher `SALAH123` diterima diam-diam `-Rp0`)* | Muhammad Akbar |
