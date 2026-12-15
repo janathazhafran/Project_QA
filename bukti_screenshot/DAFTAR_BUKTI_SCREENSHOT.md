@@ -2,8 +2,8 @@
 
 Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_screenshot/`** agar mudah ditempel langsung ke kotak *placeholder* pada **`laporan/Laporan_QA_Fervent_Apparel_Cypress_Jira.docx`**.
 
-- **Sudah Siap Tempel (`SIAP`):** **11 gambar** (+ **5 gambar ekstra** di `bukti_screenshot/ekstra/`).
-- **Perlu Diambil Tim (`MANUAL / JIRA`):** **9 gambar** (4 dari papan Jira setelah impor CSV, 2 dari terminal, 1 dari bagian F4 laporan HTML, dan 2 dari DevTools Chrome).
+- **Sudah Siap Tempel (`SIAP`):** **15 gambar** (+ **5 gambar ekstra** di `bukti_screenshot/ekstra/`).
+- **Perlu Diambil Tim (`MANUAL / TERMINAL / DEVTOOLS`):** **5 gambar** (`3.1`, `3.4`, `3.17`, `3.18`, `L.2`).
 
 | No. Gambar | Status | Nama File di `bukti_screenshot/` atau Cara Mengambil | PIC |
 |---|---|---|---|
@@ -15,10 +15,10 @@ Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_sc
 | `Gambar 3.6` | **`SIAP`** | `Gambar_3.06_TC-COL-04_Collections_Mobile_Typo_Ekslusif.png` *(mobile `390×844` + heading `"Ekslusif"`)* | Hidayat |
 | `Gambar 3.7` | **`SIAP`** | `Gambar_3.07_TC-CART-04_Voucher_SALAH123_Diterima.png` *(voucher `SALAH123` diterima diam-diam `-Rp0`)* | Muhammad Akbar |
 | `Gambar 3.8` | **`SIAP` (parsial)** | `Gambar_3.08_TC-AUTH-04_Register_Mobile.png` *(`/register` mobile `390×844`)*. Opsional: tambahkan *screenshot* tooltip validasi HTML5 email `"salah"`. | Tino |
-| `Gambar 3.9` | `PERLU DIAMBIL` | Setelah impor CSV Jira `KAN`, *screenshot* **Board** Kanban (`To Do`, `In Progress`, `In Review / Retest`, `Done`). | Janatha |
-| `Gambar 3.10` | `PERLU DIAMBIL` | Setelah impor CSV Jira `KAN`, *screenshot* **List** seluruh 31 tiket menampilkan kolom `Assignee` & `Labels`. | Hidayat |
-| `Gambar 3.11` | `PERLU DIAMBIL` | Setelah impor CSV Jira `KAN`, buka detail tiket **`BUG-01`** lalu *screenshot* deskripsi, `Priority: Highest`, dan `Assignee`. | Muhammad Akbar |
-| `Gambar 3.12` | `PERLU DIAMBIL` | Di Jira `KAN`, aktifkan tampilan filter 4 anggota / *Activity Log* lalu *screenshot* kontribusi keempat anggota. | Tino |
+| `Gambar 3.9` | **`SIAP`** | `Gambar_3.09_Jira_Board_Kanban_KAN.png` *(Board `QA Fervent Apparel`: `To Do 7`, `In Progress 11`, `In Review / Retest 0`, `Done 9`, 4 avatar)* | Janatha |
+| `Gambar 3.10` | **`SIAP`** | `Gambar_3.10_Jira_List_31_Tiket_KAN-5_sd_KAN-35.png` *(List seluruh 31 tiket `KAN-5`–`KAN-35` + `KAN-4`, kolom `Assignee`, `Priority`, `Status`, `Labels`)* | Hidayat |
+| `Gambar 3.11` | **`SIAP`** | `Gambar_3.11_Jira_Detail_BUG-01_KAN-30.png` *(detail `KAN-30` `[BUG-01]`, `Priority: Highest`, `Parent: KAN-5`, 6 label terpisah)* | Muhammad Akbar |
+| `Gambar 3.12` | **`SIAP`** | `Gambar_3.12_Jira_Summary_Workload_4_Anggota.png` *(Summary `Team workload` 4 anggota & `Epic progress`)* | Tino |
 | `Gambar 3.13` | **`SIAP`** | `Gambar_3.13_BUG-01_HTTP500_Kategori_TC-HOME-03.png` *(bukti `HTTP 500 Server Error` 4 rute kategori)* | Janatha |
 | `Gambar 3.14` | **`SIAP`** | `Gambar_3.14_BUG-02_Alpine_JS_Error_Login_TC-AUTH-03.png` *(galat `Script error.` + tooltip email tidak valid)* | Tino |
 | `Gambar 3.15` | **`SIAP`** | `Gambar_3.15_BUG-03_Keranjang_Kosong_TC-CART-03.png` *(4 pelanggaran `/cart` kosong)* | Muhammad Akbar |

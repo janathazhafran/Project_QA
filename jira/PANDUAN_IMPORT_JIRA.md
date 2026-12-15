@@ -50,6 +50,18 @@ Secara bawaan, proyek Kanban Jira Cloud menyediakan `Epic`, `Task`, `Story`, `Bu
 | Tino Widiansyah | `pic-tino` | 1 (`EPIC-4`) | 1 | 4 (`TC-AUTH-01..04`) | 1 (`BUG-02`) | **7** |
 | **Total** | | **5** | **4** | **16** | **6** | **31** |
 
-## 5. Daftar *Issue Key* untuk Disinkronkan ke Laporan `.docx`
+## 5. Hasil Impor Aktual (`15 Desember 2026` — Proyek `QA Fervent Apparel` / `KAN`)
 
-Setelah impor selesai, catat kunci aktual Jira (`KAN-4` s.d. `KAN-34` apabila hanya `KAN-1..3` yang sebelumnya ada) lalu kirimkan kembali (opsional) jika ingin kunci Jira aktual langsung ditulis ke dalam laporan Word `.docx` pada **Tahap 2**.
+Impor CSV telah dijalankan langsung ke `https://ferventtesting.atlassian.net/jira/software/projects/KAN/list` (**31 tiket berhasil**, `0` *warning*, *work type* `Bug` & *field* `Priority` telah ditambahkan, label dipisah menjadi *chip* individual via REST API, dan kolom Board **`In Review / Retest`** telah aktif). Tiket uji coba pra-ada **`KAN-4` (`Tes`)** dibiarkan utuh sehingga tiket impor menempati kunci **`KAN-5` s.d. `KAN-35`**.
+
+| Kelompok | Pemetaan Kunci Jira Aktual |
+|---|---|
+| **5 `Epic`** | `KAN-5` (`EPIC-1`), `KAN-6` (`EPIC-2`), `KAN-7` (`EPIC-3`), `KAN-8` (`EPIC-4`), `KAN-9` (`EPIC-5`) |
+| **4 `Task` Koordinasi** | `KAN-10` (`TASK-PM`), `KAN-11` (`TASK-AUTO`), `KAN-12` (`TASK-QA`), `KAN-13` (`TASK-JIRA`) |
+| **16 `Task` (`test-case`)** | `KAN-14`–`KAN-17` (`TC-HOME-01`–`04`), `KAN-18`–`KAN-21` (`TC-COL-01`–`04`), `KAN-22`–`KAN-25` (`TC-CART-01`–`04`), `KAN-26`–`KAN-29` (`TC-AUTH-01`–`04`) |
+| **6 `Bug`** | `KAN-30` (`BUG-01`), `KAN-31` (`BUG-02`), `KAN-32` (`BUG-03`), `KAN-33` (`BUG-04`), `KAN-34` (`BUG-05`), `KAN-35` (`BUG-06`) |
+
+### Tindak Lanjut Kecil yang Disarankan
+1. **Undangan 3 anggota:** Status `janatha zhafran`, `hidayatsidqr`, dan `TINO WIDIANSYAH` pada *Atlassian Administration → Users* masih `Invited` (meski sudah dapat menerima *assignment* tiket). Minta ketiganya mengonfirmasi email undangan Atlassian.
+2. **Akun duplikat Hidayat:** Terdapat dua akun Hidayat (`hidayatsidqr` yang menerima seluruh tiket CSV dan `Hidayat sidiq Rahmadhani`). Rapikan bila perlu agar konsisten.
+3. **Tiket uji coba `KAN-4` (`Tes`):** Dapat dihapus manual jika memang bukan tiket kerja proyek.
