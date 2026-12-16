@@ -40,7 +40,7 @@ Project_QA/
 ├── laporan/
 │   └── Laporan_QA_Fervent_Apparel_Cypress_Jira.docx # Laporan final (33 halaman, sampul UPGRIS, 20/20 gambar)
 └── presentasi/
-    └── Presentasi_QA_Fervent_Apparel_Cypress_Jira.pptx # Slide presentasi 14 halaman (16:9)
+    └── Presentasi_QA_Fervent_Apparel_Cypress_Jira.pptx # Slide presentasi 15 halaman (16:9, sampul UPGRIS)
 ```
 
 ## Ringkasan Hasil Pengujian (15 Desember 2026)
