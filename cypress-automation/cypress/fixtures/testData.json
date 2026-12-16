@@ -1,0 +1,61 @@
+{
+  "targetUrl": "https://fervent-apparel.onrender.com",
+  "home": {
+    "path": "/",
+    "expectedTitle": "FERVENT APPAREL — Home",
+    "navLinks": ["WOMEN", "MEN", "NEW RELEASE", "COLLECTIONS", "SALE"],
+    "searchKeyword": "Blazer",
+    "searchPath": "/collections?q=Blazer",
+    "categoryRoutes": [
+      "/collections/women",
+      "/men",
+      "/new-release",
+      "/sale"
+    ],
+    "footerServiceLabels": [
+      "Panduan Ukuran",
+      "Kebijakan Pengiriman",
+      "Pengembalian & Penukaran",
+      "Syarat & Ketentuan",
+      "Hubungi Kami"
+    ]
+  },
+  "collections": {
+    "editorialPath": "/collections-page",
+    "catalogPath": "/collections",
+    "productSlugPath": "/products/structured-azure-wrap-blazer-1",
+    "filterTabs": ["SIGNATURE", "CAPSULE", "EDITORIAL", "LIMITED EDITION", "SEMUA"],
+    "unknownKeyword": "XYZ_NONEXISTENT_999",
+    "ctaLabels": ["JELAJAHI CAPSULE", "LIHAT SEMUA KOLEKSI"]
+  },
+  "cart": {
+    "path": "/cart",
+    "expectedTitlePart": "Keranjang Belanja",
+    "expectedEmptyText": "Keranjang Anda Kosong",
+    "expectedNormalModeText": "MODE KERANJANG NORMAL",
+    "forbiddenPrefillVoucher": "FERVENTVIP",
+    "forbiddenHardcodedShipping": "GRATISONGKIR",
+    "forbiddenHardcodedCity": "Semarang",
+    "invalidVoucher": "SALAH123"
+  },
+  "auth": {
+    "loginPath": "/login",
+    "registerPath": "/register",
+    "forgotPasswordPath": "/forgot-password",
+    "forgotPasswordDirectPath": "/forgot-password/direct",
+    "protectedRoutes": [
+      "/favorites",
+      "/profile",
+      "/checkout",
+      "/admin"
+    ],
+    "invalidLoginEmpty": {
+      "email": "",
+      "password": ""
+    },
+    "invalidLoginFormat": {
+      "email": "bukan-email",
+      "password": "abc"
+    }
+  }
+}

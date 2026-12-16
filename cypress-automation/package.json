@@ -1,0 +1,31 @@
+{
+  "name": "fervent-apparel-cypress",
+  "version": "1.0.0",
+  "description": "Proyek automation testing Cypress (JavaScript) untuk aplikasi web e-commerce Fervent Apparel (Mata Kuliah Quality Assurance)",
+  "private": true,
+  "scripts": {
+    "warmup": "node scripts/warmup.js",
+    "test:open": "node scripts/warmup.js && node scripts/run-cypress.js open",
+    "test:run": "node scripts/warmup.js && node scripts/run-cypress.js initial",
+    "test:run:chrome": "node scripts/warmup.js && node scripts/run-cypress.js initial --browser chrome",
+    "test:retest": "node scripts/warmup.js && node scripts/run-cypress.js retest",
+    "test:retest:chrome": "node scripts/warmup.js && node scripts/run-cypress.js retest --browser chrome",
+    "test:home": "node scripts/warmup.js && node scripts/run-cypress.js initial --spec cypress/e2e/01-home-navigation.cy.js",
+    "test:collections": "node scripts/warmup.js && node scripts/run-cypress.js initial --spec cypress/e2e/02-collections-lookbook.cy.js",
+    "test:cart": "node scripts/warmup.js && node scripts/run-cypress.js initial --spec cypress/e2e/03-cart-checkout.cy.js",
+    "test:auth": "node scripts/warmup.js && node scripts/run-cypress.js initial --spec cypress/e2e/04-auth-access.cy.js"
+  },
+  "keywords": [
+    "cypress",
+    "qa",
+    "automation-testing",
+    "fervent-apparel",
+    "jira"
+  ],
+  "author": "Kelompok QA Fervent Apparel (Janatha, Hidayat, Muhammad Akbar, Tino)",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.5.1",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+}

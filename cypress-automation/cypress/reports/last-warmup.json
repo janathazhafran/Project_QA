@@ -1,0 +1,15 @@
+{
+  "targetUrl": "https://fervent-apparel.onrender.com/",
+  "ready": true,
+  "checkedAt": "2026-12-16T00:53:23.596Z",
+  "totalElapsedMs": 22282,
+  "attemptCount": 1,
+  "attempts": [
+    {
+      "timestamp": "2026-12-16T00:53:23.592Z",
+      "status": 200,
+      "durationMs": 22255,
+      "isLoadingPage": false
+    }
+  ]
+}
