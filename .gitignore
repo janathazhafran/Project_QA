@@ -1,9 +1,0 @@
-node_modules/
-cypress-automation/node_modules/
-cypress-automation/cypress/videos/
-cypress-automation/cypress/reports/*/videos/
-cypress-automation/cypress/reports/*/.jsons/
-cypress-automation/cypress/downloads/
-.DS_Store
-*.log
-~$*
