@@ -2,12 +2,12 @@
 
 Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_screenshot/`** agar mudah ditempel langsung ke kotak *placeholder* pada **`laporan/Laporan_QA_Fervent_Apparel_Cypress_Jira.docx`**.
 
-- **Sudah Tertanam Langsung di `.docx` (`SIAP`):** **16 gambar** (+ **5 gambar ekstra** di `bukti_screenshot/ekstra/`).
-- **Sisa *Placeholder* di `.docx`:** **4 gambar** (`3.1`, `3.17`, `3.18`, `L.2`).
+- **Sudah Tertanam Langsung di `.docx` (`SIAP`):** **18 gambar** (+ **6 gambar ekstra** di `bukti_screenshot/ekstra/`).
+- **Sisa *Placeholder* di `.docx`:** **2 gambar** (`3.17` — Hidayat, `3.18` — Muhammad Akbar).
 
 | No. Gambar | Status | Nama File di `bukti_screenshot/` atau Cara Mengambil | PIC |
 |---|---|---|---|
-| `Gambar 3.1` | `PERLU DIAMBIL` | Jalankan `npm run test:run:chrome` di terminal lalu *screenshot* baris `[warmup]` + tabel `(Run Finished)` (`4 passing, 8 failing`). | Janatha |
+| `Gambar 3.1` | **`SIAP`** | `Gambar_3.01_Terminal_Warmup_Initial_Run.png` *(log `[warmup]`, `(Run Starting)`, & `(Run Finished)`)* | Janatha |
 | `Gambar 3.2` | **`SIAP`** | `Gambar_3.02_HTML_Report_Initial_Run.png` *(diambil otomatis dari `cypress/reports/initial/index.html`)* | Hidayat |
 | `Gambar 3.3` | **`SIAP`** | `Gambar_3.03_HTML_Report_Retest.png` *(diambil otomatis dari `cypress/reports/retest/index.html`)* | Muhammad Akbar |
 | `Gambar 3.4` | **`SIAP`** | `Gambar_3.04_Kelulusan_TC-AUTH-01_dan_02_Retest.png` *(dipotong otomatis dari laporan HTML *Retest*: `TC-AUTH-01` & `02` *pass*, `03` *fail*)* | Tino |
@@ -26,7 +26,7 @@ Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_sc
 | `Gambar 3.17` | `PERLU DIAMBIL` | Buka `/` & `/login` dengan **DevTools → Elements**, *screenshot* dua kartu produk dengan `href` `/products/...` yang sama dan `<button title="Masuk dengan Facebook">` tanpa handler. | Hidayat |
 | `Gambar 3.18` | `PERLU DIAMBIL` | Buka `/cart` atau `/register` dengan **DevTools → Issues / Elements**, *screenshot* peringatan `A form field element should have an id or name attribute` dan tombol *toggle* kata sandi tanpa `aria-label`. | Muhammad Akbar |
 | `Gambar L.1` | **`SIAP`** | `Gambar_L.1_HTML_Report_Retest_FullPage.png` *(tangkapan panjang HTML report *Retest*)* | Hidayat |
-| `Gambar L.2` | `PERLU DIAMBIL` | Jalankan `npm run test:retest:chrome` di terminal lalu *screenshot* penuh dari baris `[warmup]` hingga tabel `(Run Finished)`. | Tino |
+| `Gambar L.2` | **`SIAP`** | `Gambar_L.2_Terminal_Retest_Full.png` *(format 3 kolom lanskap penuh dari `[warmup]` hingga `(Run Finished)`; versi 2 kolom tersedia di `ekstra/Gambar_L.2_Terminal_Retest_2Kolom.png`)* | Tino *(dibantu Janatha)* |
 
 ### Gambar Ekstra Pendukung (`bukti_screenshot/ekstra/`)
 - `BUG-01_HTTP500_Search_Blazer_TC-HOME-02.png`
@@ -34,3 +34,4 @@ Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_sc
 - `Beranda_Mobile_390x844.png`
 - `Beranda_Desktop_1440x900.png`
 - `Cart_Mobile_390x844.png`
+- `Gambar_L.2_Terminal_Retest_2Kolom.png` *(alternatif 2 kolom lebih besar untuk `Gambar L.2`)*
