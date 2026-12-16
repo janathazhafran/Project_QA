@@ -35,7 +35,7 @@ Project_QA/
 │   ├── jira-import-fervent-apparel.csv              # 31 tiket siap impor ke Jira Cloud (KAN)
 │   └── PANDUAN_IMPORT_JIRA.md                       # Panduan impor & pemetaan kolom Jira
 ├── bukti_screenshot/
-│   ├── DAFTAR_BUKTI_SCREENSHOT.md                   # Pemetaan 20 screenshot (16 tertanam di .docx + 4 placeholder)
+│   ├── DAFTAR_BUKTI_SCREENSHOT.md                   # Pemetaan 20 screenshot (19 tertanam di .docx + 1 placeholder)
 │   └── *.png                                        # Bukti gambar siap tempel ke laporan Word
 ├── laporan/
 │   └── Laporan_QA_Fervent_Apparel_Cypress_Jira.docx # Laporan lengkap (25 halaman, format .docx)
