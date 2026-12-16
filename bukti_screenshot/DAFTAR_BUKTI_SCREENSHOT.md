@@ -2,8 +2,8 @@
 
 Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_screenshot/`** agar mudah ditempel langsung ke kotak *placeholder* pada **`laporan/Laporan_QA_Fervent_Apparel_Cypress_Jira.docx`**.
 
-- **Sudah Tertanam Langsung di `.docx` (`SIAP`):** **19 gambar** (+ **6 gambar ekstra** di `bukti_screenshot/ekstra/`).
-- **Sisa *Placeholder* di `.docx`:** **1 gambar** (`3.17` — Hidayat).
+- **Sudah Tertanam Langsung di `.docx` (`SIAP`):** **20 gambar (LENGKAP, 0 *placeholder*)** (+ **7 gambar ekstra** di `bukti_screenshot/ekstra/`).
+- **Sisa *Placeholder* di `.docx`:** **Tidak ada (0).**
 
 | No. Gambar | Status | Nama File di `bukti_screenshot/` atau Cara Mengambil | PIC |
 |---|---|---|---|
@@ -23,8 +23,8 @@ Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_sc
 | `Gambar 3.14` | **`SIAP`** | `Gambar_3.14_BUG-02_Alpine_JS_Error_Login_TC-AUTH-03.png` *(galat `Script error.` + tooltip email tidak valid)* | Tino |
 | `Gambar 3.15` | **`SIAP`** | `Gambar_3.15_BUG-03_Keranjang_Kosong_TC-CART-03.png` *(4 pelanggaran `/cart` kosong)* | Muhammad Akbar |
 | `Gambar 3.16` | **`SIAP`** | `Gambar_3.16_BUG-04_Empty_State_Dan_CTA_Hash_TC-COL-03.png` *(tanpa *empty state* & CTA `#`)* | Janatha |
-| `Gambar 3.17` | `PERLU DIAMBIL` | Buka `/` & `/login` dengan **DevTools → Elements**, *screenshot* dua kartu produk dengan `href` `/products/...` yang sama dan `<button title="Masuk dengan Facebook">` tanpa handler. | Hidayat |
-| `Gambar 3.18` | **`SIAP`** | `Gambar_3.18_BUG-06_DevTools_Issues_Dan_Toggle.png` *(komposit faktual: tangkapan langsung `/cart` & `/register` + isu DevTools `id`/`name` + potongan HTML aktual tombol *toggle*, *checkbox*, dan `reg_password`)* | Muhammad Akbar |
+| `Gambar 3.17` | **`SIAP`** | `Gambar_3.17_BUG-05_Duplikasi_Slug_Dan_Facebook.png` *(dua panel Chrome DevTools `Elements`: duplikasi slug `structured-azure-wrap-blazer-1` di `/` & tombol Facebook tanpa `@click`/`href` di `/login`)* | Hidayat |
+| `Gambar 3.18` | **`SIAP`** | `Gambar_3.18_BUG-06_DevTools_Issues_Dan_Toggle.png` *(gabungan dua tangkapan layar Chrome DevTools: Panel A `/cart` tab `Issues` `id`/`name` 2 resources; Panel B `/register` sorotan tombol *toggle* sandi `28×42` & tab `Issues`. Alternatif komposit HTML tersimpan di `ekstra/Gambar_3.18_Komposit_HTML_Alternatif.png`)* | Muhammad Akbar |
 | `Gambar L.1` | **`SIAP`** | `Gambar_L.1_HTML_Report_Retest_FullPage.png` *(tangkapan panjang HTML report *Retest*)* | Hidayat |
 | `Gambar L.2` | **`SIAP`** | `Gambar_L.2_Terminal_Retest_Full.png` *(format 3 kolom lanskap penuh dari `[warmup]` hingga `(Run Finished)`; versi 2 kolom tersedia di `ekstra/Gambar_L.2_Terminal_Retest_2Kolom.png`)* | Tino *(dibantu Janatha)* |
 
@@ -35,3 +35,4 @@ Seluruh *screenshot* yang sudah tersedia telah dikumpulkan di folder **`bukti_sc
 - `Beranda_Desktop_1440x900.png`
 - `Cart_Mobile_390x844.png`
 - `Gambar_L.2_Terminal_Retest_2Kolom.png` *(alternatif 2 kolom lebih besar untuk `Gambar L.2`)*
+- `Gambar_3.18_Komposit_HTML_Alternatif.png` *(alternatif komposit HTML mentah untuk `Gambar 3.18`)*
